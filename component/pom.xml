@@ -42,16 +42,14 @@
                             org.snakeyaml.engine.*,
                             com.jayway.jsonpath.*,
                             org.reflections.*,
-                            org.apache.commons.lang3.*,
-                            com.google.gson.*,
                             com.github.erosb.*,
                             org.everit.json.schema.*,
-                            org.json.*,
-                            net.minidev.json.*,
-                            net.minidev.asm.*
+                            org.json.*
                         </Private-Package>
                         <Import-Package>
-                            com.google.gson.*
+                            com.google.gson.*;version="[2.11,3)",
+                            org.apache.commons.lang3.*;version="[3.12,4)",
+                            net.minidev.json.*;version="[2.5,3)"
                         </Import-Package>
                         <Export-Package>
                             !org.wso2.rule.validator.internal.*,

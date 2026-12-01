@@ -68,6 +68,16 @@
                 <version>${apache.commons.lang3.version}</version>
             </dependency>
             <dependency>
+                <groupId>net.minidev</groupId>
+                <artifactId>json-smart</artifactId>
+                <version>${net.minidev.json-smart.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>net.minidev</groupId>
+                <artifactId>accessors-smart</artifactId>
+                <version>${net.minidev.json-smart.version}</version>
+            </dependency>
+            <dependency>
                 <groupId>org.junit.jupiter</groupId>
                 <artifactId>junit-jupiter</artifactId>
                 <version>${junit.jupiter.version}</version>
@@ -148,6 +158,7 @@
         <apache.commons.lang3.version>3.12.0</apache.commons.lang3.version>
         <org.snakeyaml.snakeyaml.engine.version>2.9</org.snakeyaml.snakeyaml.engine.version>
         <com.jayway.jsonpath.version>2.9.0</com.jayway.jsonpath.version>
+        <net.minidev.json-smart.version>2.6.1</net.minidev.json-smart.version>
         <com.google.code.gson.version>2.11.0</com.google.code.gson.version>
         <compiler.plugin.version>3.0</compiler.plugin.version>
         <com.github.erosb.everit-json-schema.version>1.14.4</com.github.erosb.everit-json-schema.version>
